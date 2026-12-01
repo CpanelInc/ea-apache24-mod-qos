@@ -17,6 +17,6 @@
     },
     "fix_dh_usrlocal": 1,
     "add_to_build_requires": [
-        ["libpcre3-dev", "libpcre2-dev"]
+        "libpcre2-dev"
     ]
 }
