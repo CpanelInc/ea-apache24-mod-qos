@@ -8,7 +8,7 @@
 %endif
 
 Name: %{ns_name}-%{nice_name}
-Version: 11.79
+Version: 11.81
 Summary: mod_qos is a quality of service module for the Apache Web Server.
 
 # Doing release_prefix this way for Release allows for OBS-proof versioning, See EA-4556 for more details
@@ -112,6 +112,12 @@ rm -rf %{buildroot}
 %config(noreplace) %{_sysconfdir}/apache2/conf.d/qos.conf
 
 %changelog
+* Tue Dec 01 2026 Cory McIntire <cory.mcintire@webpros.com> - 11.81-1
+- EA-13679: Update ea-apache24-mod-qos from v11.80 to v11.81
+
+* Tue Nov 24 2026 EA4 Update Bot <cory.mcintire@webpros.com> - 11.80-1
+- EA-13675: Update ea-apache24-mod-qos from v11.79 to v11.80
+
 * Sat Jun 06 2026 EA4 Update Bot <cory.mcintire@webpros.com> - 11.79-1
 - EA-13457: Update ea-apache24-mod-qos from v11.78 to v11.79
 
